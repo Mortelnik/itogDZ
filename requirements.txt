@@ -1,0 +1,15 @@
+pandas
+numpy
+pyarrow
+matplotlib
+seaborn
+scikit-learn
+statsmodels
+scipy
+statsforecast
+mlforecast
+utilsforecast
+lightgbm
+xgboost
+catboost
+jupyter
